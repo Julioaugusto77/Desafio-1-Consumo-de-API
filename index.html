@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitSearch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>FitSearch</h1>
+    <p>Busque exercícios por grupo muscular</p>
+  </header>
+
+  <div class="container">
+
+    <div class="busca-area">
+      <select id="grupo-muscular">
+        <option value="">-- Escolha um grupo --</option>
+        <option value="chest">Peito</option>
+        <option value="back">Costas</option>
+        <option value="upper legs">Pernas</option>
+        <option value="upper arms">Braços</option>
+        <option value="waist">Abdômen / Core</option>
+        <option value="shoulders">Ombros</option>
+        <option value="lower legs">Panturrilha</option>
+        <option value="cardio">Cardio</option>
+      </select>
+      <button onclick="buscarExercicios()">Buscar</button>
+    </div>
+
+    <p id="status" class="status"></p>
+
+    <div id="lista-exercicios" class="cards"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

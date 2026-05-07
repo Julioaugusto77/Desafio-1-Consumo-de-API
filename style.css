@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  color: #222;
+}
+
+header {
+  background: #2e7d32;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+header p {
+  font-size: 0.9rem;
+  margin-top: 4px;
+  color: #c8e6c9;
+}
+
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+.busca-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.busca-area select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.busca-area button {
+  padding: 10px 20px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.busca-area button:hover {
+  background: #1b5e20;
+}
+
+.status {
+  text-align: center;
+  color: #666;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #2e7d32;
+}
+
+.card h3 {
+  font-size: 0.95rem;
+  text-transform: capitalize;
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 0.75rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin-right: 6px;
+  text-transform: capitalize;
+}
+
+.tag.equipamento {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+@media (min-width: 480px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
